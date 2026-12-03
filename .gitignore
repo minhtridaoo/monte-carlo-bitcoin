@@ -1,0 +1,8 @@
+crawl/node_modules/
+crawl/package-lock.json
+.dukascopy-cache/
+__pycache__/
+.ipynb_checkpoints/
+# thư mục thử crawl, không commit
+thu_nghiem/
+crawl/download/
