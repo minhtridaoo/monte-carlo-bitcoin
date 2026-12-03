@@ -1,0 +1,13 @@
+{
+  "name": "fpt-exogenous-crawl",
+  "private": true,
+  "type": "module",
+  "description": "Tải biến ngoại sinh (Nasdaq-100, USD/JPY, S&P 500) từ Dukascopy bằng dukascopy-node",
+  "scripts": {
+    "fetch": "node fetch_dukascopy.mjs"
+  },
+  "engines": { "node": ">=20" },
+  "dependencies": {
+    "dukascopy-node": "1.52.0"
+  }
+}

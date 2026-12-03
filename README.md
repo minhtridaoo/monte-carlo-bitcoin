@@ -1,30 +1,31 @@
-# Đồ án XSTK nâng cao: Hurst, Monte Carlo và dự báo xác suất giá Bitcoin
+# Đồ án XSTK nâng cao: Hurst, Monte Carlo và dự báo xác suất giá cổ phiếu FPT
 
-Đọc trước: [TONG_QUAN.md](TONG_QUAN.md) (đồ án là gì, kết quả đến đâu). Phân công: [PLAN.md](PLAN.md).
+Đọc trước: [TONG_QUAN.md](TONG_QUAN.md) (đồ án là gì, vì sao đổi từ BTC sang FPT). Phân công: [PLAN.md](PLAN.md). **Lưu ý về dữ liệu: [LUU_Y_DATA.md](LUU_Y_DATA.md).**
+Bản Bitcoin cũ vẫn ở nhánh `main`. Bản FPT ở nhánh `fpt-pivot`.
 
 ## Cài đặt
 ```bash
 pip install -r requirements.txt
+cd crawl && npm install        # chỉ cần nếu muốn tải lại biến ngoại sinh (Node.js >= 20)
 ```
 
-## Dữ liệu
-- Nguồn: Yahoo Finance (`BTC-USD`, nến ngày), tải bằng `yfinance`.
-- Snapshot cố định được lưu ở `data/raw/btc_usd_daily.csv` (tải ngày 18/11/2026). **Cả nhóm dùng chung file này, không tự tải lại riêng.**
-- Mẫu phân tích: 17/09/2014 → 16/11/2026, tức 4.443 lợi suất log, không thiếu ngày nào. Ngày cắt được đặt trong `src/data.py` (`END`).
-- Tạo lại file processed: `python src/data.py`. Tải lại từ Yahoo: `python src/data.py --refresh` (sẽ ghi đè snapshot cũ).
+## Dữ liệu (nhóm tự crawl, snapshot ngày 03/12/2026)
+| File | Nội dung | Tạo bằng |
+|---|---|---|
+| `data/raw/fpt_daily.csv` | FPT (HOSE) OHLCV đã điều chỉnh, VND, 13/12/2006 → 03/12/2026 | `python src/crawl_fpt.py` (API Vietcap, đối chiếu VNDirect) |
+| `data/raw/exo_usatechidxusd.csv`, `exo_usa500idxusd.csv`, `exo_usdjpy.csv` | Nasdaq-100, S&P 500, USD/JPY, nến ngày, 2013 → 2026 | `cd crawl && npm run fetch` (`dukascopy-node`) |
+| `data/processed/fpt_logret.csv` | Close và LogReturn, mẫu chính 02/01/2013 → 03/12/2026 (3.471 lợi suất) | `python src/data.py` |
+
+**Cả nhóm dùng chung các snapshot này, không tự crawl lại.** Crawl lại (sẽ ghi đè): `python src/data.py --refresh`.
 
 ## Cấu trúc
 ```
-data/raw, data/processed   dữ liệu gốc và đã xử lý
-src/data.py                tải và tiền xử lý dữ liệu, tính lợi suất log
-src/fbm.py                 mô phỏng fGn/fBm (Davies–Harte), dùng lại cho notebook 03
-src/hurst.py               ước lượng H (R/S, DFA, Wavelet Haar) và kiểm định Lo (1991)
-src/simulate.py            mô phỏng Monte Carlo: GBM, gfBm, Bootstrap iid, Bootstrap khối (dùng lại cho notebook 04)
-notebooks/01_eda.ipynb     EDA và RQ1 (kiểm định phân phối chuẩn, tính dừng, ACF)
-notebooks/02_hurst.ipynb   RQ2: kiểm chứng bộ ước lượng, kiểm định surrogate, bootstrap CI, H trượt
-notebooks/03_montecarlo.ipynb  dự báo phân phối giá 180 ngày, VaR/ES, sai số Monte Carlo, độ nhạy
-figures/                   hình xuất ra từ notebook (dùng cho báo cáo và slide)
-report/, slides/           báo cáo IEEE và slide
+src/crawl_fpt.py           crawl FPT (Vietcap + đối chiếu VNDirect), CLI: -i -from -to -dir
+crawl/fetch_dukascopy.mjs  tải Nasdaq-100, S&P 500, USD/JPY bằng dukascopy-node
+src/data.py                tiền xử lý, lợi suất log; TRADING_DAYS = 250; --asset btc cho bản cũ
+src/fbm.py, hurst.py, simulate.py   giữ nguyên từ bản BTC
+notebooks/01..05           EDA, Hurst, Monte Carlo, backtest, Nasdaq → FPT
+figures/, report/, slides/
 ```
 
 ## Chạy lại notebook từ đầu
