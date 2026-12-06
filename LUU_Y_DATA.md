@@ -11,7 +11,6 @@
 | `data/raw/exo_usatechidxusd.csv` | Nasdaq-100 (cho RQ4) | 3.543 | 01/01/2013 → 02/12/2026 |
 | `data/raw/exo_usa500idxusd.csv` | S&P 500 (đối chứng RQ4) | 3.527 | 01/01/2013 → 02/12/2026 |
 | `data/raw/exo_usdjpy.csv` | Tỷ giá USD/JPY (đối chứng RQ4) | 3.630 | 01/01/2013 → 02/12/2026 |
-| `data/raw/btc_usd_daily.csv`, `data/processed/btc_usd_logret.csv` | Dữ liệu BTC của bản cũ, **không dùng nữa** | | |
 
 Trong notebook chỉ cần gọi như cũ:
 ```python

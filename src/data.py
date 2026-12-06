@@ -3,7 +3,6 @@
 Chạy từ thư mục gốc của dự án:
     python src/data.py                 # FPT: dùng snapshot raw sẵn có (crawl nếu chưa có)
     python src/data.py --refresh       # FPT: crawl lại, ghi đè snapshot cũ
-    python src/data.py --asset btc     # BTC-USD (đồ án cũ), tải bằng yfinance
 
 Notebook vẫn gọi như cũ: `df = preprocess(download())`, kết quả có cột Close và LogReturn.
 
@@ -40,19 +39,11 @@ ASSETS = {
         "start": "2013-01-02",
         # Ngày cắt cố định để cả nhóm dùng cùng một mẫu: phiên cuối khi crawl (03/12/2026).
         "end": "2026-12-03",
-        "calendar": "trading",
-    },
-    "btc": {
-        "raw": ROOT / "data" / "raw" / "btc_usd_daily.csv",
-        "processed": ROOT / "data" / "processed" / "btc_usd_logret.csv",
-        "start": "2014-09-17",
-        "end": "2026-11-16",
-        "calendar": "daily",
     },
 }
 DEFAULT_ASSET = "fpt"
 
-# Giữ tên cũ để code BTC cũ không bị lỗi import.
+# Hằng số tiện dùng trong notebook.
 RAW_PATH = ASSETS[DEFAULT_ASSET]["raw"]
 PROCESSED_PATH = ASSETS[DEFAULT_ASSET]["processed"]
 START = ASSETS[DEFAULT_ASSET]["start"]
@@ -65,27 +56,10 @@ def download(refresh: bool = False, asset: str = DEFAULT_ASSET) -> pd.DataFrame:
     if cfg["raw"].exists() and not refresh:
         return load_raw(asset)
 
-    if asset == "fpt":
-        subprocess.run([sys.executable, str(ROOT / "src" / "crawl_fpt.py"), "-i", "FPT"],
-                       check=True)
-    else:
-        _download_btc(cfg["raw"])
+    subprocess.run([sys.executable, str(ROOT / "src" / "crawl_fpt.py"), "-i", asset.upper()],
+                   check=True)
     return load_raw(asset)
 
-
-def _download_btc(path: Path) -> None:
-    import yfinance as yf
-
-    df = yf.download("BTC-USD", start=ASSETS["btc"]["start"], interval="1d",
-                     auto_adjust=False, progress=False)
-    if df.empty:
-        raise RuntimeError("yfinance không trả về dữ liệu, kiểm tra kết nối mạng.")
-    if isinstance(df.columns, pd.MultiIndex):
-        df.columns = df.columns.get_level_values(0)
-    df.index = pd.to_datetime(df.index).tz_localize(None)
-    df.index.name = "Date"
-    path.parent.mkdir(parents=True, exist_ok=True)
-    df[["Open", "High", "Low", "Close", "Adj Close", "Volume"]].to_csv(path)
 
 
 def load_raw(asset: str = DEFAULT_ASSET) -> pd.DataFrame:
@@ -102,17 +76,11 @@ def preprocess(df: pd.DataFrame, asset: str = DEFAULT_ASSET,
     out = out[out["Close"] > 0].dropna()
     out = out.loc[start:end]
 
-    if cfg["calendar"] == "daily":
-        # BTC giao dịch mọi ngày: thiếu ngày nào là lỗi dữ liệu.
-        missing = pd.date_range(out.index.min(), out.index.max()).difference(out.index)
-        if len(missing) > 0:
-            raise ValueError(f"Thiếu {len(missing)} ngày: {list(missing.date)[:10]}")
-    else:
-        # Cổ phiếu: nghỉ cuối tuần, lễ, Tết (dài nhất ~11 ngày lịch). Khoảng trống dài
-        # hơn 14 ngày lịch nghĩa là dữ liệu thiếu thật hoặc mã bị tạm ngừng giao dịch.
-        gaps = out.index.to_series().diff().dt.days
-        if (gaps > 14).any():
-            raise ValueError(f"Khoảng trống bất thường: {gaps[gaps > 14].to_dict()}")
+    # Cổ phiếu nghỉ cuối tuần, lễ, Tết (dài nhất ~11 ngày lịch). Khoảng trống dài hơn
+    # 14 ngày lịch nghĩa là dữ liệu thiếu thật hoặc mã bị tạm ngừng giao dịch.
+    gaps = out.index.to_series().diff().dt.days
+    if (gaps > 14).any():
+        raise ValueError(f"Khoảng trống bất thường: {gaps[gaps > 14].to_dict()}")
 
     out["LogReturn"] = np.log(out["Close"]).diff()
     out = out.dropna()
