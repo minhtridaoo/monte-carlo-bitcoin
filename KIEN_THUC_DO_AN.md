@@ -1,6 +1,6 @@
 # Tổng hợp kiến thức đồ án – Nhóm 02 (DS101)
 
-> **Đề tài:** *Cổ phiếu FPT có trí nhớ dài hạn không? Kiểm định chỉ số Hurst, dự báo xác suất bằng mô phỏng Monte Carlo và tác động của thị trường Mỹ (HOSE, 2013–2026)*. Tiểu luận theo **Hướng 3** (tự đặt bài toán, tự thu thập dữ liệu), tối đa 10 điểm.
+> **Đề tài:** *Trí nhớ dài hạn và dự báo phân phối giá cổ phiếu FPT: Tiếp cận bằng chỉ số Hurst, mô phỏng Monte Carlo và liên kết với thị trường Mỹ*. Tiểu luận theo **Hướng 3** (tự đặt bài toán, tự thu thập dữ liệu), tối đa 10 điểm.
 >
 > **Mục đích file này:** mỗi thành viên đọc xong phải (1) kể lại được toàn bộ đồ án trong 2 phút, (2) giải thích được từng phương pháp: ý tưởng, công thức, cách code tính, cách đọc kết quả, và (3) trả lời được câu hỏi vấn đáp về phần mình phụ trách.
 >

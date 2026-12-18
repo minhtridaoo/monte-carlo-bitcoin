@@ -8,7 +8,7 @@
 ## 1. Đồ án này là gì?
 
 **Tên đề tài (dự kiến):**
-> *Cổ phiếu FPT có trí nhớ dài hạn không? Kiểm định chỉ số Hurst, dự báo xác suất bằng mô phỏng Monte Carlo và tác động của thị trường Mỹ (HOSE, 2013–2026)*
+> *Trí nhớ dài hạn và dự báo phân phối giá cổ phiếu FPT: Tiếp cận bằng chỉ số Hurst, mô phỏng Monte Carlo và liên kết với thị trường Mỹ*
 
 **Tóm tắt:** nhóm **tự crawl** giá ngày của FPT (2006–2026) từ API công khai của Vietcap, rồi đối chiếu với VNDirect. Nhóm cũng tải chỉ số Nasdaq-100, S&P 500 và tỷ giá USD/JPY từ Dukascopy bằng thư viện `dukascopy-node`. Trên dữ liệu đó, nhóm áp dụng lại toàn bộ bộ công cụ của bản Bitcoin: kiểm định phân phối, chỉ số Hurst với kiểm định surrogate, 4 mô hình Monte Carlo (GBM, gfBm, Bootstrap iid, Bootstrap khối) và backtest. Nhóm bổ sung hai điểm riêng của cổ phiếu Việt Nam: **biên độ giá ±7%** và **mối liên hệ với thị trường Mỹ**.
 
