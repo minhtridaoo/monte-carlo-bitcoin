@@ -1,133 +1,115 @@
-# Kế hoạch và phân công (cập nhật 07/12/2026 → nộp ~16/12/2026)
+# Kế hoạch hoàn thiện báo cáo và slide – Nhóm 02 (cập nhật 18/12/2026)
 
-> Đọc [TONG_QUAN.md](TONG_QUAN.md) trước (mục 2b có toàn bộ kết quả chính). File này ghi **ai làm gì, khi nào xong và thế nào là xong**.
-> ⚠️ Hướng dẫn môn ghi hạn nộp là **"tuần 10"**. Ngày 16/12 vẫn là **giả định**, Trí cần hỏi giảng viên ngày thật.
+> Thành viên: **Đào Xuân Minh Trí** (24521826, nhóm trưởng) · **Giảng Thế Anh** (24520092) · **Nguyễn Nhất Anh** (24520113).
+> Đọc trước: [TONG_QUAN.md](TONG_QUAN.md) (mục 2b: kết quả chính) và mục 1 dưới đây (yêu cầu của giảng viên).
+> 📢 **Thông báo của giảng viên (16/12/2026), thay cho phần "sản phẩm cần nộp" trong file hướng dẫn cũ:**
+> 1. **Học bù:** sáng thứ Ba **22/12/2026**, từ 8:15, phòng học cũ.
+> 2. **Nộp tiểu luận: 3 file** gồm **báo cáo chính**, **file trình chiếu (không nén zip)** và **video trình chiếu (không tăng tốc)**.
+> 3. **Hạn nộp:** **1 ngày sau lịch thi tự luận chính thức** (lúc thông báo chưa có lịch). Nếu thi ngày 05/01/2027 như dự kiến thì hạn là **06/01/2027**. Phải xác nhận lại khi có lịch thi chính thức.
+> 4. **Thi cuối kỳ:** tự luận, 75 phút.
+>
+> Nhóm **thuyết trình online bằng video**: tối đa 6 phút, cả 3 người cùng nói (mục 6).
 
-## 0. Tình trạng (07/12)
+## 0. Tình trạng (18/12, sau thông báo của giảng viên)
 
-| Sản phẩm phải nộp | Trạng thái |
+| Sản phẩm phải nộp | File | Trạng thái |
+|---|---|---|
+| Báo cáo viết (IEEE, 5–6 trang) | `report/Nhóm 02.docx` + `.pdf` | ✅ **bản nháp đầy đủ, 5 trang**, chờ Thế Anh duyệt |
+| Slide (≤ 12) | `slides/Nhóm 02.pptx` (+ bản PDF) | ✅ **bản nháp 12 slide, có ghi chú người nói**, chờ Nhất Anh duyệt |
+| **Video trình chiếu** (≤ 6 phút, không tăng tốc, cả 3 cùng nói) | `Nộp bài/Nhóm 02.mp4` | ❌ **chưa quay** (mục 6) |
+| *(Không phải nộp)* Source code | Link GitHub public ở cuối báo cáo | ✅ |
+
+Thư mục nộp `DS101/Đồ án/Nộp bài/` hiện có `Nhóm 02.pdf` (báo cáo chính) và `Nhóm 02.pptx` (trình chiếu); còn thiếu `Nhóm 02.mp4`. Bản `.docx` để sửa nằm ở `report/`. **Khi sửa báo cáo hoặc slide, sửa bản trong repo rồi chép lại vào `Nộp bài/`.**
+
+## 1. Yêu cầu của giảng viên (từ "Phần tổng hợp file teacher") và cách bản nháp đáp ứng
+
+| Yêu cầu | Bản nháp |
 |---|---|
-| Source code: dữ liệu tự crawl, `src/`, 5 notebook (RQ1–RQ4 + dự báo) | ✅ xong, mỗi notebook có ô tóm tắt kết quả ở cuối |
-| **Báo cáo IEEE 5–6 trang** (50% điểm) | ❌ **Thế Anh** |
-| **Slide ≤ 12 + thuyết trình/video** (40% điểm, gồm cả trả lời câu hỏi) | ❌ **Nhất Anh** |
+| Ghi rõ thực hiện theo hướng nào | Trang 1: "Hướng 3: tự đặt bài toán, tự thu thập dữ liệu" (tối đa 10 điểm) |
+| Giới thiệu có **tình hình nghiên cứu trong nước và quốc tế** | Mục I có 2 đoạn: quốc tế [3]–[9], trong nước [10]–[12] (đã kiểm tra là bài báo có thật) |
+| Chỉ liệt kê tài liệu **nhóm có đọc và dùng** | 17 tài liệu, đều được trích trong bài. **Mỗi người phải đọc lướt ít nhất tóm tắt các tài liệu thuộc phần mình** |
+| Báo cáo **5–6 trang** kể cả tài liệu tham khảo, ngắn hơn hoặc dài hơn là **không đạt** | 5 trang (trang 5 khoảng nửa trang). **Không được cắt bớt nội dung**; nếu thêm thì không quá 6 trang |
+| Viết thành đoạn văn, tránh gạch đầu dòng không có dẫn nhập | Toàn bộ là đoạn văn |
+| Format IEEE, template Word A4 | Khổ A4, 2 cột, Times New Roman 10pt, đề mục kiểu IEEE. Nếu giảng viên đòi đúng file template thì chép nội dung sang template ở https://www.ieee.org/conferences/publishing/templates.html |
+| **Bảng phân công** trong báo cáo | Bảng VIII cuối bài |
+| Slide **≤ 12** (kể cả tiêu đề và kết luận), mỗi dòng ≤ 3 line, chữ ≥ 14, tiêu đề đúng nội dung | 12 slide, chữ ≥ 14 (trừ chữ bên trong hình kết quả) |
+| Video trình chiếu **≤ 6 phút, cả nhóm cùng nói, không tăng tốc** | Ghi chú người nói ở từng slide: tổng 766 từ, khoảng 5–5,5 phút nếu nói tốc độ bình thường |
+| Nộp **3 file** (thông báo 16/12): báo cáo chính, trình chiếu (không zip), video (không tăng tốc); đặt tên `{Nhóm xx}.*`, 1 người nộp | `Nhóm 02.pdf`, `Nhóm 02.pptx`, `Nhóm 02.mp4` |
+| Barem: nội dung báo cáo 30%, hình thức 20%, slide + thuyết trình + trả lời 40%, **đặt câu hỏi cho nhóm khác 10%** | Mỗi người chuẩn bị câu hỏi cho nhóm khác (việc C2) |
 
-Bản Bitcoin cũ được lưu trữ ở tag `btc-version`, không dùng nữa.
+## 2. Ai "thuộc" phần nào (trình bày và trả lời vấn đáp)
 
-> **Về dùng AI:** phần code có sự hỗ trợ của AI. Nếu môn yêu cầu, ghi rõ trong báo cáo (một đoạn ngắn cuối bài). **Mỗi người phải tự giải thích được phần mình "thuộc" ở mục 1**, vì giảng viên sẽ hỏi.
+| Người | Thuộc phần | Slide nói | Mục báo cáo | Notebook phải tự chạy lại và hiểu |
+|---|---|---|---|---|
+| **Trí** | Dữ liệu, RQ2 (Hurst), RQ4 (Nasdaq → FPT) | 1, 2, 3, 5, 10 | I, II.A, II.C, II.F, III.B, III.E | `02_hurst`, `05_exogenous`, `src/crawl_fpt.py` |
+| **Thế Anh** | RQ1 (phân phối, biên độ), RQ3 (backtest) | 4, 9, 11 | II.B, II.E, III.A, III.D, V | `01_eda`, `04_backtest`, `src/metrics.py` |
+| **Nhất Anh** | Monte Carlo, dự báo, VaR/ES | 6, 7, 8 | II.D, III.C, IV | `03_montecarlo`, `src/simulate.py` |
 
----
+Câu hỏi vấn đáp mẫu cho từng người: mục 5 của TONG_QUAN.
 
-## 1. Ai "thuộc" phần nào (để trình bày và trả lời vấn đáp)
+## 3. Phân công
 
-Dù ai viết báo cáo hay làm slide, **khi thuyết trình và vấn đáp, mỗi người nói và trả lời phần của mình**. "Thuộc" nghĩa là: tự chạy lại notebook trên máy mình, giải thích được từng bước làm gì và vì sao, đọc được mọi con số trong ô tóm tắt, và trả lời được các câu hỏi tương ứng ở mục 5 của TONG_QUAN.
+### 👤 Giảng Thế Anh: **chịu trách nhiệm báo cáo**
+| Mã | Việc | Hạn |
+|---|---|---|
+| A1 | Đọc toàn bộ `report/Nhóm 02.docx`, sửa câu chữ cho tự nhiên, kiểm tra chính tả | 24/12 |
+| A2 | Kiểm tra hình thức: đúng 5–6 trang, bảng/hình được đánh số và nhắc tới trong bài, tài liệu tham khảo đúng thứ tự trích dẫn. Nếu giảng viên yêu cầu đúng template IEEE thì chép sang template | 24/12 |
+| A3 | Tự chạy lại notebook 01 và 04, hiểu phần RQ1, RQ3 (mục 2) | 22/12 |
+| A4 | Xuất bản cuối `Nhóm 02.pdf` (từ `report/Nhóm 02.docx`), chép vào `Nộp bài/` | 30/12 |
 
-| Người | Thuộc phần | File phải đọc hiểu | Phải trả lời được (ví dụ) |
-|---|---|---|---|
-| **Trí** | Dữ liệu (crawl, đối chiếu nguồn), **RQ2 Hurst**, **RQ4 Nasdaq → FPT** | `src/crawl_fpt.py`, `crawl/fetch_dukascopy.mjs`, `src/data.py`, `src/hurst.py`, `notebooks/02_hurst.ipynb`, `notebooks/05_exogenous.ipynb`, `LUU_Y_DATA.md` | Dữ liệu lấy ở đâu, có tin được không? Vì sao không lấy FPT từ Dukascopy? Kiểm định surrogate là gì, H0 là gì? Vì sao H của r ≈ 0.5 mà H của \|r\| ≈ 0.78? Dùng Nasdaq hôm trước có phải nhìn trước tương lai không? Tương quan 0.16 có ý nghĩa thực tế không? |
-| **Thế Anh** | **RQ1 phân phối và biên độ**, **RQ3 backtest** | `notebooks/01_eda.ipynb`, `notebooks/04_backtest.ipynb`, `src/metrics.py` | H0 của Jarque–Bera, Shapiro, ADF, KPSS, Ljung–Box là gì? Vì sao √250? Biên độ ±7% ảnh hưởng gì? CRPS, PIT, Kupiec, Diebold–Mariano là gì? Vì sao dùng Newey–West? Mô hình nào tốt nhất, vì sao gfBm tệ hơn? |
-| **Nhất Anh** | **Mô phỏng Monte Carlo và dự báo 120 phiên** | `notebooks/03_montecarlo.ipynb`, `src/simulate.py`, `src/fbm.py` | 4 mô hình khác nhau thế nào? Đọc fan chart ra sao? VaR khác ES thế nào? 10 000 quỹ đạo đã đủ chưa? Vì sao 4 mô hình gần giống nhau ở 120 phiên? Vì sao gfBm rộng hơn khi H > 0.5? |
+### 👤 Nguyễn Nhất Anh: **chịu trách nhiệm slide và thuyết trình**
+| Mã | Việc | Hạn |
+|---|---|---|
+| N1 | Duyệt `slides/Nhóm 02.pptx`: chỉnh màu, bố cục theo ý nhóm, giữ ≤ 12 slide, chữ ≥ 14, mỗi khối chữ ≤ 3 dòng | 24/12 |
+| N2 | Đọc ghi chú người nói (Notes) của từng slide, sửa cho tự nhiên; bấm giờ tổng ≤ 6 phút | 24/12 |
+| N3 | Tự chạy lại notebook 03, hiểu phần Monte Carlo (mục 2) | 22/12 |
+| N4 | Tổ chức tập và **quay video** theo mục 6, xuất `Nhóm 02.mp4` | 28/12 |
 
----
-
-## 2. Phân công
-
-### 👤 Thế Anh: viết **báo cáo IEEE** (và thuộc RQ1, RQ3)
-| Mã | Việc | Hạn | Thế nào là xong |
-|---|---|---|---|
-| A1 | Pull `main`, chạy lại notebook 01 và 04 trên máy mình, đọc hiểu (mục 1) | 08/12 | Giải thích được RQ1, RQ3 trong buổi họp 08/12 |
-| A2 | Viết nháp **mục I–III** theo dàn ý ở mục 3 | 10/12 | File nháp trong `report/` |
-| A3 | Viết **mục IV, V**, tóm tắt, tài liệu tham khảo; chèn hình và bảng | 12/12 | Bản đủ 5–6 trang, đúng template IEEE A4 |
-| A4 | Sửa theo góp ý của Trí và Nhất Anh, xuất file `Nhóm xx.docx` và `.pdf` | 14/12 | File cuối cùng |
-
-### 👤 Nhất Anh: làm **slide và video** (và thuộc phần Monte Carlo)
-| Mã | Việc | Hạn | Thế nào là xong |
-|---|---|---|---|
-| N1 | Pull `main`, chạy lại notebook 03 trên máy mình, đọc hiểu (mục 1) | 08/12 | Giải thích được phần Monte Carlo trong buổi họp 08/12 |
-| N2 | Làm slide bản nháp theo khung ở mục 4 | 10/12 | File `.pptx` đủ 12 slide |
-| N3 | Hoàn thiện slide: số liệu khớp với báo cáo, mỗi dòng ≤ 3 line, chữ ≥ 14 | 13/12 | File `Nhóm xx.pptx` |
-| N4 | Soạn kịch bản nói (ai nói slide nào, khoảng 30 giây/slide), tổ chức tập; nếu quay video thì ≤ 6 phút, cả 3 cùng nói | 15/12 | Đã tập hoặc quay xong |
-
-### 👤 Trí: trưởng nhóm, kiểm tra và nộp (và thuộc dữ liệu, RQ2, RQ4)
-| Mã | Việc | Hạn | Thế nào là xong |
-|---|---|---|---|
-| T1 | Hỏi giảng viên hạn nộp thật, format, rubric, số nhóm | 08/12 | Gửi nhóm |
-| T2 | Đăng ký lại tên đề tài FPT, kiểm tra không trùng | 08/12 | Có tên trong bảng đăng ký |
-| T3 | Mời 2 bạn vào repo, gửi plan này | 07/12 | 2 bạn pull được |
-| T4 | Đọc hiểu phần mình thuộc (mục 1). Thử seed 2027, 2028 ở notebook 02 | 09/12 | Giải thích được trong buổi họp 08/12 |
-| T5 | Gửi Thế Anh 3–4 tài liệu cho phần Giới thiệu (nghiên cứu Hurst/Monte Carlo trên thị trường VN và quốc tế; môn bắt buộc có "tình hình trong nước và quốc tế") | 09/12 | Danh sách kèm 1–2 câu tóm tắt mỗi bài |
-| T6 | **Kiểm tra số liệu**: mọi con số trong báo cáo và slide phải khớp với ô tóm tắt của notebook. Viết **bảng phân công** (môn bắt buộc) và đoạn khai báo dùng AI | 13/12 | Đã duyệt |
-| T7 | Nộp 3 file `Nhóm xx.*` (báo cáo, slide, source code) lên Moodle | 16/12 | Đã nộp |
+### 👤 Đào Xuân Minh Trí: **nhóm trưởng, kiểm tra và nộp**
+| Mã | Việc | Hạn |
+|---|---|---|
+| T1 | ✅ Đã có thông báo 16/12 (3 file, hạn = sau lịch thi 1 ngày). Còn: theo dõi lịch thi chính thức để chốt ngày nộp | khi có lịch thi |
+| T2 | Gửi 2 bạn bản nháp và plan này | 19/12 |
+| T3 | Đối chiếu mọi con số trong báo cáo và slide với ô tóm tắt của notebook (đã khớp ở bản nháp; kiểm tra lại sau khi 2 bạn sửa) | 30/12 |
+| T4 | Tự chạy lại notebook 02, 05, hiểu phần mình (mục 2) | 22/12 |
+| T5 | Nộp 3 file trong `Nộp bài/` lên Moodle ("Nộp đồ án") | ngày sau lịch thi (dự kiến 06/01/2027) |
 
 ### 👥 Chung
 | Mã | Việc | Hạn |
 |---|---|---|
-| C1 | **Họp 08/12:** mỗi người trình bày phần mình thuộc (mục 1), khoảng 15 phút/người. 2 bạn kia đặt câu hỏi như giảng viên | 08/12 |
-| C2 | Đọc chéo báo cáo và slide | 13/12 |
-| C3 | Tập thuyết trình hoặc quay video | 14–15/12 |
+| C1 | Họp 20–30 phút: mỗi người trình bày phần mình, 2 bạn kia hỏi như giảng viên | 22/12 (sau học bù) |
+| C2 | Mỗi người chuẩn bị **2–3 câu hỏi cho nhóm khác** (barem "đặt câu hỏi" 10%; hỏi tại lớp hoặc theo cách giảng viên thông báo khi thuyết trình online): ngắn gọn, đúng trọng tâm, lịch sự | khi giảng viên tổ chức |
+| C3 | Tập thuyết trình online đủ 12 slide, ≤ 6 phút | 26/12 |
 
----
+## 4. Lịch (hạn nộp dự kiến 06/01/2027; xác nhận khi có lịch thi)
 
-## 3. Dàn ý báo cáo (Thế Anh viết; IEEE, **5–6 trang kể cả tài liệu tham khảo**)
+Hạn nộp còn xa, nhưng **06/01 trùng tuần thi cả 3 môn**, nên nhóm chốt mọi thứ **trước 31/12** để tuần đầu tháng 1 chỉ còn ôn thi.
 
-Mỗi RQ khoảng 1 đoạn + 1 hình hoặc bảng. Viết thành đoạn văn, tránh gạch đầu dòng không có dẫn nhập (quy định của môn). Số liệu lấy từ **TONG_QUAN mục 2b** và ô tóm tắt cuối mỗi notebook.
-
-| Mục | Nội dung | Nguồn | Hình/bảng đề xuất |
-|---|---|---|---|
-| Tóm tắt | 150 từ: bài toán, dữ liệu, phương pháp, 4 kết quả chính | TONG_QUAN 2b | |
-| I. Giới thiệu | FPT và thị trường VN; vì sao dự báo **phân phối** chứ không phải một con số; nghiên cứu trong nước và quốc tế; 4 câu hỏi nghiên cứu | T5 | |
-| II. Dữ liệu và Phương pháp | Crawl (Vietcap, VNDirect, Dukascopy), đối chiếu nguồn, giá điều chỉnh, biên độ, lợi suất log; Hurst (R/S, DFA, Wavelet) + surrogate + Lo; 4 mô hình Monte Carlo; thiết kế backtest + CRPS/Kupiec/DM; hồi quy HAC | `LUU_Y_DATA.md`, đầu mỗi notebook | Bảng 4 mô hình |
-| III.A RQ1 | Không chuẩn, kurtosis, biên độ ±7% | notebook 01 | `01_distribution.png` |
-| III.B RQ2 | Bảng H và p-value cho r, \|r\| | notebook 02 | `02_rolling_hurst.png` |
-| III.C Dự báo | Trung vị, khoảng 90%, các xác suất, VaR/ES | notebook 03 | `03_fan_charts.png` |
-| III.D RQ3 | CRPS, độ phủ, DM; gfBm tệ hơn; khoảng quá hẹp ở 120 phiên | notebook 04 | Bảng CRPS + độ phủ, `04_pit.png` |
-| III.E RQ4 | Tương quan, hồi quy HAC, ngoài mẫu | notebook 05 | `05_quintiles.png` |
-| IV. Thảo luận | "Câu chuyện chung" ở cuối TONG_QUAN 2b; ý nghĩa với nhà đầu tư | | |
-| V. Kết luận và Hạn chế | Tham số tĩnh, chưa có GARCH, khoảng dự báo quá hẹp ở 120 phiên, chỉ một cổ phiếu, giá Dukascopy là CFD | | |
-| Bảng phân công | (Trí viết) | | |
-| Tài liệu tham khảo | Chỉ tài liệu nhóm **thực sự đọc và dùng**: Lo 1991, Peng 1994, Politis & Romano 1994, Davies & Harte 1987, Gneiting & Raftery 2007, Diebold & Mariano 1995, Newey & West 1987, Campbell & Thompson 2008, Tarnopolski 2017, cùng tài liệu từ T5 | | |
-
-Template: IEEE Word A4 tại https://www.ieee.org/conferences/publishing/templates.html
-
----
-
-## 4. Khung slide (Nhất Anh làm; **tối đa 12 slide**, chữ ≥ 14, mỗi dòng ≤ 3 line)
-
-Mỗi slide một ý, một hình. Người nói là người "thuộc" phần đó.
-
-| # | Slide | Nội dung chính | Hình | Người nói |
-|---|---|---|---|---|
-| 1 | Tiêu đề | Tên đề tài, nhóm, thành viên | | Trí |
-| 2 | Bài toán và 4 câu hỏi | Vì sao FPT; dự báo phân phối chứ không phải một con số | | Trí |
-| 3 | Dữ liệu tự thu thập | Vietcap + VNDirect (đối chiếu ≤ 0,44%), Dukascopy; 3.471 phiên 2013–2026 | `01_price_returns.png` | Trí |
-| 4 | RQ1: lợi suất không chuẩn | Kurtosis 3,2, biên ±7% cắt đuôi | `01_distribution.png` | Thế Anh |
-| 5 | RQ2: trí nhớ dài hạn? | H(r) ≈ 0,5 (không có), H(\|r\|) ≈ 0,78 (có) | `02_rolling_hurst.png` | Trí |
-| 6 | 4 mô hình Monte Carlo | GBM, gfBm, Bootstrap iid, Bootstrap khối | bảng | Nhất Anh |
-| 7 | Dự báo 120 phiên | Trung vị ≈ 44.000 đ, khoảng 90% là 30.400–62.700 đ, P(giảm) ≈ 57% | `03_fan_charts.png` | Nhất Anh |
-| 8 | Rủi ro: VaR/ES | GBM đánh giá thấp rủi ro cực đoan ngắn hạn | bảng VaR | Nhất Anh |
-| 9 | RQ3: backtest | GBM ≈ Bootstrap tốt nhất, gfBm tệ hơn có ý nghĩa, khoảng quá hẹp ở 120 phiên | `04_pit.png` | Thế Anh |
-| 10 | RQ4: Nasdaq → FPT | Tương quan 0,16, b = 0,20, R²_OS = 2,9% | `05_quintiles.png` | Trí |
-| 11 | Kết luận và hạn chế | Câu chuyện chung, 3 hạn chế chính | | Thế Anh |
-| 12 | Cảm ơn và hỏi đáp | | | cả nhóm |
-
----
-
-## 5. Lịch
-
-| Mốc | Phải đạt |
+| Ngày | Phải đạt |
 |---|---|
-| **07/12 (CN)** | Trí push code, mời 2 bạn vào repo, gửi plan này. |
-| **08/12 (T2)** | **Họp C1**: mỗi người trình bày phần mình thuộc. Đã biết hạn nộp thật, đã đăng ký đề tài. |
-| **10/12 (T4)** | Báo cáo nháp mục I–III. Slide nháp đủ 12 slide. |
-| **12/12 (T6)** | Báo cáo đủ 5–6 trang. Slide hoàn chỉnh. |
-| **13/12 (T7)** | Trí kiểm tra số liệu, cả nhóm đọc chéo. |
-| **14–15/12** | Sửa, tập thuyết trình hoặc quay video. |
-| **16/12** | Nộp 3 file. |
+| **22/12 (T3)** | Học bù sáng 8:15. Sau buổi học, họp C1: mỗi người trình bày phần mình thuộc |
+| **24/12 (T5)** | Thế Anh duyệt xong báo cáo (A1–A2), Nhất Anh duyệt xong slide và kịch bản (N1–N2) |
+| **26/12 (T7)** | Tập thuyết trình online ít nhất 1 lần, bấm giờ ≤ 6 phút (C3) |
+| **28/12 (CN)** | **Quay video** (N4), xuất `Nhóm 02.mp4` |
+| **30/12 (T4)** | Trí kiểm tra số liệu và cả 3 file (T3), chép vào `Nộp bài/` |
+| **Ngày sau lịch thi** (dự kiến 06/01/2027) | Trí nộp 3 file lên Moodle (T5); nộp sớm hơn nếu Moodle đã mở |
 
-**Họp:** 3 buổi/tuần, mỗi buổi khoảng 20 phút. Mỗi người báo 3 ý: đã làm gì, sẽ làm gì, đang bí ở đâu.
+## 5. Quy tắc
+- Không sửa notebook và dữ liệu: phần code đã chốt. Mọi con số trong báo cáo và slide phải lấy từ notebook.
+- Sửa báo cáo và slide trên nhánh riêng (`theanh`, `nhatanh`) hoặc gửi file cho Trí. Đừng hai người cùng sửa một file một lúc.
+- Viết "120 phiên (khoảng 6 tháng)", không viết "180 ngày". Mọi khẳng định phải kèm p-value hoặc khoảng tin cậy.
+- *Lưu ý riêng:* **Bài thực hành 2** (`Nhóm 02.ipynb`, nộp chậm nhất tuần 14) là sản phẩm **khác** với đồ án này, xem phần B của file hướng dẫn môn.
 
-## 6. Quy tắc chung
-- **Không sửa** `data/raw/`, **không tự crawl lại**, không sửa notebook nếu chưa hỏi Trí. Phần code đã chốt.
-- Mọi đơn vị thời gian là **phiên**. Viết "120 phiên (~6 tháng)", không viết "180 ngày".
-- Mọi khẳng định trong báo cáo phải kèm p-value hoặc khoảng tin cậy. Không viết kiểu "chứng minh hoàn toàn".
-- Hình lấy từ `figures/`.
-- **Git:** báo cáo và slide để trong `report/` và `slides/`. Mỗi người làm trên nhánh riêng (`theanh`, `nhatanh`), xong thì mở Pull Request vào `main`.
+## 6. Quay video thuyết trình online
+
+**Yêu cầu:** tối đa **6 phút**, **không tăng tốc** (quay và xuất ở tốc độ 1x), **cả 3 người cùng nói**, nội dung bám theo 12 slide. Tên file `Nhóm 02.mp4`.
+
+**Cách quay đề xuất (đơn giản nhất): họp Google Meet hoặc Zoom rồi bấm ghi hình.**
+1. Trí mở `Nhóm 02.pptx` ở chế độ trình chiếu (Slide Show) và chia sẻ màn hình. Mỗi người bật camera nếu được, để thấy cả 3 cùng tham gia.
+2. Nói theo thứ tự trong ghi chú (Notes) của từng slide: **Trí** slide 1, 2, 3, 5, 10; **Thế Anh** slide 4, 9, 11; **Nhất Anh** slide 6, 7, 8; slide 12 cả nhóm. Người đang nói nhắc Trí chuyển slide, hoặc chuyển quyền điều khiển.
+3. Bấm ghi hình (Record) từ đầu đến cuối, **không cắt ghép để rút ngắn**. Nếu nói vấp hoặc lố 6 phút thì quay lại cả lượt.
+4. Xuất MP4 (720p hoặc 1080p là đủ, file nhẹ dễ nộp Moodle), kiểm tra lại độ dài ≤ 6:00 và có tiếng của cả 3 người.
+
+**Cách khác:** dùng PowerPoint → Recording → **Record** (từng người lần lượt ghi giọng cho các slide của mình trên cùng một file `.pptx`), sau đó File → Export → **Create a Video**. Cách này không cần họp cùng lúc, nhưng phải chuyền file cho nhau và chỉ một người sửa file tại một thời điểm.
+
+**Mẹo:** kịch bản trong Notes khoảng 766 từ, tương đương 5–5,5 phút nếu nói tốc độ bình thường, nên **đừng thêm nội dung**. Tập trước 1 lần và bấm giờ từng phần: Trí khoảng 2 phút 10 giây, Thế Anh khoảng 1 phút 30 giây, Nhất Anh khoảng 1 phút 20 giây.
