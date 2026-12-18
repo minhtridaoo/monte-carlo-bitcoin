@@ -14,7 +14,7 @@
 
 | Sản phẩm phải nộp | File | Trạng thái |
 |---|---|---|
-| Báo cáo viết (IEEE, 5–6 trang) | `report/Nhóm 02.docx` + `.pdf` | ✅ **bản nháp đầy đủ, 6 trang** (trang 6 chỉ có phần cuối tài liệu tham khảo), chờ Thế Anh duyệt |
+| Báo cáo viết (IEEE, 5–6 trang) | `report/Nhóm 02.docx` + `.pdf` | ✅ **bản hoàn thiện, 6 trang** (19/12): 9 hình (có sơ đồ quy trình), 8 bảng, 6 công thức, 17 tài liệu trích theo đúng thứ tự. **Không giao ai sửa nữa** |
 | Slide (≤ 12) | `slides/Nhóm 02.pptx` (+ bản PDF) | ✅ **bản nháp 12 slide, có ghi chú người nói**, chờ Nhất Anh duyệt |
 | **Video trình chiếu** (≤ 6 phút, không tăng tốc, cả 3 cùng nói) | `Nộp bài/Nhóm 02.mp4` | ❌ **chưa quay** (mục 6) |
 | *(Không phải nộp)* Source code | Link GitHub public ở cuối báo cáo | ✅ |
@@ -28,7 +28,7 @@ Thư mục nộp `DS101/Đồ án/Nộp bài/` hiện có `Nhóm 02.pdf` (báo c
 | Ghi rõ thực hiện theo hướng nào | Trang 1: "Hướng 3: tự đặt bài toán, tự thu thập dữ liệu" (tối đa 10 điểm) |
 | Giới thiệu có **tình hình nghiên cứu trong nước và quốc tế** | Mục I có 2 đoạn: quốc tế [3]–[9], trong nước [10]–[12] (đã kiểm tra là bài báo có thật) |
 | Chỉ liệt kê tài liệu **nhóm có đọc và dùng** | 17 tài liệu, đều được trích trong bài. **Mỗi người phải đọc lướt ít nhất tóm tắt các tài liệu thuộc phần mình** |
-| Báo cáo **5–6 trang** kể cả tài liệu tham khảo, ngắn hơn hoặc dài hơn là **không đạt** | 6 trang: 5 trang đầy và khoảng 1/5 cột ở trang 6. **Biên an toàn:** viết thêm tối đa khoảng 1,5 cột (không sang trang 7), cắt bớt tối đa khoảng 1/2 cột (không tụt xuống dưới 5 trang). Sau mỗi lần sửa phải xuất PDF và xem lại số trang |
+| Báo cáo **5–6 trang** kể cả tài liệu tham khảo, ngắn hơn hoặc dài hơn là **không đạt** | 6 trang: trang 6 có cột trái đầy, cột phải khoảng một nửa (khoảng 5,7 trang). **Biên an toàn:** thêm tối đa khoảng 1/2 cột, cắt tối đa khoảng 1 cột. Nếu cần sửa thì sửa `report/build/report.js` rồi dựng lại (hướng dẫn ở đầu file), xuất PDF và xem lại số trang |
 | Viết thành đoạn văn, tránh gạch đầu dòng không có dẫn nhập | Toàn bộ là đoạn văn |
 | Format IEEE, template Word A4 | Theo đúng thông số template IEEE A4: lề trên 19 mm, **lề dưới 43 mm**, lề trái/phải 14,32 mm, 2 cột cách nhau 4,22 mm, Times New Roman 10pt, khối tác giả 3 cột (tên, khoa, trường, thành phố, MSSV), tóm tắt và từ khoá đậm 9pt, đề mục chữ in hoa nhỏ đánh số La Mã, chú thích bảng/hình 8pt, tài liệu tham khảo 8pt (sửa ngày 18/12). Nếu chép sang file template gốc (https://www.ieee.org/conferences/publishing/templates.html) thì số trang có thể đổi, phải kiểm tra lại |
 | **Bảng phân công** trong báo cáo | Bảng VIII cuối bài |
@@ -49,13 +49,13 @@ Câu hỏi vấn đáp mẫu cho từng người: mục 5 của TONG_QUAN.
 
 ## 3. Phân công
 
-### 👤 Giảng Thế Anh: **chịu trách nhiệm báo cáo**
+### 👤 Giảng Thế Anh: **thuộc RQ1, RQ3 và trình bày** (báo cáo đã hoàn thiện, không cần sửa)
 | Mã | Việc | Hạn |
 |---|---|---|
-| A1 | Đọc toàn bộ `report/Nhóm 02.docx`, sửa câu chữ cho tự nhiên, kiểm tra chính tả | 24/12 |
-| A2 | Kiểm tra hình thức: đúng 5–6 trang, bảng/hình được đánh số và nhắc tới trong bài, tài liệu tham khảo đúng thứ tự trích dẫn. Định dạng đã theo thông số template IEEE A4; **không đổi lề, cỡ chữ, khoảng cách** khi sửa | 24/12 |
+| A1 | Đọc mục II.B, II.E, III.A, III.D của báo cáo và mục 4, 7 của `KIEN_THUC_DO_AN.md`; giải thích được mọi con số | 24/12 |
+| A2 | Tập phần nói của mình trong video (slide 4, 9, 11, khoảng 1 phút 30 giây) | 26/12 |
 | A3 | Tự chạy lại notebook 01 và 04, hiểu phần RQ1, RQ3 (mục 2) | 22/12 |
-| A4 | Xuất bản cuối `Nhóm 02.pdf` (từ `report/Nhóm 02.docx`), chép vào `Nộp bài/` | 30/12 |
+| A4 | Chuẩn bị 2–3 câu hỏi cho nhóm khác (C2) | khi giảng viên tổ chức |
 
 ### 👤 Nguyễn Nhất Anh: **chịu trách nhiệm slide và thuyết trình**
 | Mã | Việc | Hạn |
@@ -70,7 +70,7 @@ Câu hỏi vấn đáp mẫu cho từng người: mục 5 của TONG_QUAN.
 |---|---|---|
 | T1 | ✅ Đã có thông báo 16/12 (3 file, hạn = sau lịch thi 1 ngày). Còn: theo dõi lịch thi chính thức để chốt ngày nộp | khi có lịch thi |
 | T2 | Gửi 2 bạn bản nháp và plan này | 19/12 |
-| T3 | Đối chiếu mọi con số trong báo cáo và slide với ô tóm tắt của notebook (đã khớp ở bản nháp; kiểm tra lại sau khi 2 bạn sửa) | 30/12 |
+| T3 | Đối chiếu mọi con số trong báo cáo và slide với ô tóm tắt của notebook (báo cáo đã kiểm tra 19/12; còn kiểm tra slide nếu Nhất Anh sửa) | 30/12 |
 | T4 | Tự chạy lại notebook 02, 05, hiểu phần mình (mục 2) | 22/12 |
 | T5 | Nộp 3 file trong `Nộp bài/` lên Moodle ("Nộp đồ án") | ngày sau lịch thi (dự kiến 06/01/2027) |
 
