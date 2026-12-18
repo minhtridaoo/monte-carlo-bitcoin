@@ -1,6 +1,6 @@
 # Đồ án XSTK nâng cao: Hurst, Monte Carlo và dự báo xác suất giá cổ phiếu FPT
 
-Đọc trước: [TONG_QUAN.md](TONG_QUAN.md) (đồ án là gì, vì sao đổi từ BTC sang FPT). Phân công: [PLAN.md](PLAN.md). **Lưu ý về dữ liệu: [LUU_Y_DATA.md](LUU_Y_DATA.md).**
+Đọc trước: [TONG_QUAN.md](TONG_QUAN.md) (đồ án là gì, vì sao đổi từ BTC sang FPT). Phân công: [PLAN.md](PLAN.md). **Lưu ý về dữ liệu: [LUU_Y_DATA.md](LUU_Y_DATA.md).** **Ôn vấn đáp: [KIEN_THUC_DO_AN.md](KIEN_THUC_DO_AN.md)** (bản Word: `report/KIEN_THUC_DO_AN.docx`).
 Bản Bitcoin cũ được lưu trữ ở tag `btc-version` (không dùng nữa). Nhánh làm việc chính là `main`.
 
 ## Cài đặt
