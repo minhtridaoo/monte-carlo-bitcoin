@@ -1,6 +1,6 @@
 # Tổng quan đồ án: đọc file này trước tiên
 
-> Dành cho cả nhóm (Trí, Thế Anh, Nhất Anh). Phân công chi tiết xem ở [PLAN.md](PLAN.md), cách cài đặt và chạy code xem ở [README.md](README.md).
+> Dành cho cả nhóm (Trí, Thế Anh, Nhất Anh). **Bản chi tiết để ôn vấn đáp (công thức, cách code tính, ngân hàng câu hỏi theo người): [KIEN_THUC_DO_AN.md](KIEN_THUC_DO_AN.md).** Phân công chi tiết xem ở [PLAN.md](PLAN.md), cách cài đặt và chạy code xem ở [README.md](README.md).
 > **Cập nhật 06/12/2026:** đồ án đã chuyển hẳn sang **cổ phiếu FPT**, và **cả 5 notebook đã chạy xong trên FPT** (kết quả ở mục 2b). Bản Bitcoin cũ được lưu trữ ở tag git `btc-version` (commit `a0496b6`), không dùng nữa.
 
 ---
